@@ -1,0 +1,5 @@
+-- Intentionally contains no demo businesses, products or sales: the app must run on real data only.
+-- System roles and permissions are created by migrations/0002_security.sql (they are configuration, not sample data).
+--
+-- To make someone a Super Administrator (platform-level read access to all businesses), run once in the Supabase SQL editor:
+--   insert into public.platform_admins (user_id) select id from auth.users where email = 'you@example.com';
